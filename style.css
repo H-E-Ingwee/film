@@ -1,0 +1,29 @@
+/* --- START CSS --- */
+
+/* Set Inter as the default font */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #111827; /* bg-gray-900 */
+}
+
+/* Custom scrollbar for a subtle thematic touch */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #1f2937; /* bg-gray-800 */
+}
+::-webkit-scrollbar-thumb {
+    background: #4b5563; /* bg-gray-600 */
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #6b7280; /* bg-gray-500 */
+}
+
+/* Custom class for the app's panel height */
+.app-panel-height {
+    height: calc(100vh - 200px); /* Fullscreen minus some padding */
+    min-height: 600px;
+}
+/* --- END CSS --- */

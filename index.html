@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StoryAI - AI Storyboard Generator</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome CDN (for film-themed icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" xintegrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Link to your external CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="bg-gray-900 text-gray-100">
+
+    <!-- Header / Navbar -->
+    <header class="bg-gray-900/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-700">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="text-2xl font-bold text-white flex items-center space-x-2">
+                <i class="fa-solid fa-film text-yellow-500"></i>
+                <span>StoryAI</span>
+            </a>
+            
+            <!-- Mobile Menu Button (hidden on desktop) -->
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg text-gray-300 hover:bg-gray-700">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+
+            <!-- Desktop Nav -->
+            <div id="desktop-menu" class="hidden md:flex items-center space-x-6">
+                <a href="#home" class="text-gray-300 hover:text-yellow-500 transition-colors">Home</a>
+                <a href="#features" class="text-gray-300 hover:text-yellow-500 transition-colors">Features</a>
+                <a href="#app" class="text-gray-300 hover:text-yellow-500 transition-colors">Try The App</a>
+                <a href="#" class="text-gray-300 hover:text-yellow-500 transition-colors">Log In</a>
+                <a href="#" class="bg-yellow-500 text-gray-900 font-medium px-4 py-2 rounded-lg hover:bg-yellow-400 transition-colors">
+                    Sign Up
+                </a>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu (hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-4 space-y-2">
+            <a href="#home" class="block text-gray-300 hover:bg-gray-700 p-2 rounded-lg">Home</a>
+            <a href="#features" class="block text-gray-300 hover:bg-gray-700 p-2 rounded-lg">Features</a>
+            <a href="#app" class="block text-gray-300 hover:bg-gray-700 p-2 rounded-lg">Try The App</a>
+            <a href="#" class="block text-gray-300 hover:bg-gray-700 p-2 rounded-lg">Log In</a>
+            <a href="#" class="block bg-yellow-500 text-gray-900 font-medium px-4 py-2 rounded-lg hover:bg-yellow-400 transition-colors text-center">
+                Sign Up
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="container mx-auto px-4 py-20 md:py-32 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight">
+                Translate Your Script to Storyboard.
+                <span class="text-yellow-500">Instantly.</span>
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-gray-300 max-w-3xl mx-auto">
+                StoryAI is your AI co-pilot for film production. We parse your script, understand your scenes, and generate compelling concept art and storyboards in seconds.
+            </p>
+            <a href="#app" class="mt-10 inline-block bg-yellow-500 text-gray-900 font-bold px-8 py-3 rounded-lg text-lg hover:bg-yellow-400 transition-all shadow-lg shadow-yellow-500/20">
+                <i class="fa-solid fa-rocket mr-2"></i>
+                Start Creating Your Story
+            </a>
+        </section>
+
+        <!-- "How it Works" Section -->
+        <section id="how-it-works" class="bg-gray-800 py-20">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-white mb-12">How It Works</h2>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    
+                    <!-- Step 1 -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-20 h-20 bg-gray-900 rounded-full flex items-center justify-center border-4 border-yellow-500">
+                            <i class="fa-solid fa-scroll text-3xl text-yellow-500"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mt-4">1. Paste Your Script</h3>
+                        <p class="text-gray-400 mt-2">Paste your screenplay directly into our editor. Our NLP model identifies characters, locations, and actions.</p>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-20 h-20 bg-gray-900 rounded-full flex items-center justify-center border-4 border-yellow-500">
+                            <i class="fa-solid fa-wand-magic-sparkles text-3xl text-yellow-500"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mt-4">2. AI Generates Shots</h3>
+                        <p class="text-gray-400 mt-2">Our AI suggests individual shots and generates stunning concept art and storyboard panels for each one.</p>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-20 h-20 bg-gray-900 rounded-full flex items-center justify-center border-4 border-yellow-500">
+                            <i class="fa-solid fa-grip-vertical text-3xl text-yellow-500"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mt-4">3. Arrange & Export</h3>
+                        <p class="text-gray-400 mt-2">Drag-and-drop your panels to build your sequence. Tweak prompts, regenerate, and export your final storyboard.</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section (with Real Image Placeholders) -->
+        <section id="features" class="py-20">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-white mb-12">A Co-pilot for Every Creator</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Feature 1: Image Placeholder -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1510127034890-ba27e48133b3?w=600&h=400&fit=crop&q=80" alt="Vintage film camera" class="w-full h-48 object-cover" onerror="this.src='https://placehold.co/600x400/111827/4b5563?text=Vintage+Camera'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white">Script-Aware Parsing</h3>
+                            <p class="text-gray-400 mt-2">StoryAI doesn't just read words, it understands script format. It knows "INT." means location and "JANE (V.O.)" is a character.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2: Image Placeholder -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&h=400&fit=crop&q=80" alt="Director's clapperboard" class="w-full h-48 object-cover" onerror="this.src='https://placehold.co/600x400/111827/4b5563?text=Clapperboard'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white">Style Consistency</h3>
+                            <p class="text-gray-400 mt-2">Lock in your art style. From "anime" to "cinematic" or "charcoal sketch," maintain a consistent look across all your panels.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 3: Image Placeholder -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1598048243160-2598b9c61463?w=600&h=400&fit=crop&q=80" alt="Reels of film" class="w-full h-48 object-cover" onerror="this.src='https://placehold.co/600x400/111827/4b5563?text=Film+Reel'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white">Drag & Drop Editor</h3>
+                            <p class="text-gray-400 mt-2">Your workspace is a visual timeline. Easily re-order shots, add notes, and build your narrative flow intuitively.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- App Mockup Section -->
+        <section id="app" class="container mx-auto px-4 py-20">
+            <h2 class="text-3xl font-bold text-center text-white mb-12">The StoryAI Workbench</h2>
+            
+            <div class="bg-gray-800 rounded-lg shadow-2xl p-4 md:p-6 overflow-hidden">
+                <!-- App Header/Toolbar -->
+                <div class="flex flex-col md:flex-row justify-between items-center pb-4 border-b border-gray-700">
+                    <div class="flex items-center space-x-4 mb-4 md:mb-0">
+                        <h3 class="text-xl font-semibold text-white">My First Film Project</h3>
+                        <button class="text-gray-400 hover:text-white"><i class="fa-solid fa-pen"></i></button>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <button class="text-gray-300 hover:text-white bg-gray-700 px-3 py-2 rounded-lg text-sm">
+                            <i class="fa-solid fa-gear mr-2"></i>Settings
+                        </button>
+                        <button class="text-gray-900 bg-yellow-500 hover:bg-yellow-400 font-medium px-4 py-2 rounded-lg text-sm">
+                            <i class="fa-solid fa-file-export mr-2"></i>Export PDF
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 3-Panel App Layout -->
+                <div class="grid lg:grid-cols-3 gap-4 md:gap-6 mt-6">
+
+                    <!-- Column 1: Script & Scenes -->
+                    <div class="bg-gray-900 p-4 rounded-lg app-panel-height flex flex-col">
+                        <h4 class="text-lg font-semibold text-white mb-3">1. Script Editor</h4>
+                        <textarea id="script-input" class="w-full h-40 bg-gray-800 text-gray-200 p-3 rounded-lg border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-500" placeholder="Paste your script here...&#10;&#10;INT. COFFEE SHOP - NIGHT&#10;&#10;JANE (30s) sips her coffee, alone.&#10;&#10;A MAN (40s) watches her from the bar."></textarea>
+                        
+                        <button id="parse-button" class="mt-3 w-full bg-yellow-500 text-gray-900 font-medium py-2 px-4 rounded-lg hover:bg-yellow-400 transition-colors flex items-center justify-center">
+                            <span id="parse-text"><i class="fa-solid fa-wand-magic-sparkles mr-2"></i>Parse Script</span>
+                            <span id="parse-loader" class="hidden"><i class="fa-solid fa-spinner fa-spin mr-2"></i>Parsing...</span>
+                        </button>
+
+                        <hr class="border-gray-700 my-4">
+
+                        <h4 class="text-lg font-semibold text-white mb-3">Parsed Scenes</h4>
+                        <div id="scene-list" class="flex-1 overflow-y-auto space-y-2 pr-2">
+                            <!-- JS will populate this -->
+                            <p id="scene-placeholder" class="text-gray-500 text-sm p-4 text-center">Click "Parse Script" to see your scenes here.</p>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Generation Panel -->
+                    <div class="bg-gray-900 p-4 rounded-lg app-panel-height flex flex-col">
+                        <h4 class="text-lg font-semibold text-white mb-3">2. Shot Generator</h4>
+                        <div id="generator-placeholder" class="flex-1 flex flex-col items-center justify-center text-gray-600 text-center p-4">
+                            <i class="fa-solid fa-camera-retro text-5xl mb-4"></i>
+                            <p>Select a scene from the left to start generating.</p>
+                        </div>
+
+                        <div id="generator-content" class="hidden flex-1 flex-col">
+                            <label for="prompt-input" class="text-sm font-medium text-gray-300 mb-1">AI Prompt</label>
+                            <textarea id="prompt-input" class="w-full h-28 bg-gray-800 text-gray-200 p-3 rounded-lg border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-500" placeholder="AI prompt will appear here..."></textarea>
+                            
+                            <label for="style-input" class="text-sm font-medium text-gray-300 mt-3 mb-1">Style</label>
+                            <input id="style-input" type="text" class="w-full bg-gray-800 text-gray-200 p-3 rounded-lg border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-500" value="Cinematic, film noir, high contrast">
+                            
+                            <button id="generate-button" class="mt-3 w-full bg-green-600 text-white font-medium py-2 px-4 rounded-lg hover:bg-green-500 transition-colors flex items-center justify-center">
+                                <span id="generate-text"><i class="fa-solid fa-image mr-2"></i>Generate</span>
+                                <span id="generate-loader" class="hidden"><i class="fa-solid fa-spinner fa-spin mr-2"></i>Generating...</span>
+                            </button>
+
+                            <!-- Generated Image Area -->
+                            <div id="image-output" class="flex-1 bg-gray-800 rounded-lg mt-4 flex items-center justify-center border border-gray-700 overflow-hidden">
+                                <p id="image-placeholder" class="text-gray-500">Image will appear here</p>
+                                <img id="generated-image" src="" alt="Generated storyboard panel" class="hidden w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Column 3: Storyboard Timeline -->
+                    <div class="bg-gray-900 p-4 rounded-lg app-panel-height flex flex-col">
+                        <h4 class="text-lg font-semibold text-white mb-3">3. Storyboard Timeline</h4>
+                        <div id="storyboard-timeline" class="flex-1 overflow-y-auto space-y-3 pr-2">
+                            <!-- JS will populate this -->
+                            <p id="storyboard-placeholder" class="text-gray-500 text-sm p-4 text-center">Your generated panels will appear here. Drag to re-order.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 border-t border-gray-700 mt-20 py-10">
+        <div class="container mx-auto px-4 text-center text-gray-400">
+            <a href="#" class="text-xl font-bold text-white flex items-center justify-center space-x-2 mb-4">
+                <i class="fa-solid fa-film text-yellow-500"></i>
+                <span>StoryAI</span>
+            </a>
+            <p>© 2025 StoryAI by Brian Ingwee. All rights reserved.</p>
+            <p class="text-sm mt-1">Bringing your vision to life, one frame at a time.</p>
+        </div>
+    </footer>
+
+
+    <!-- Link to your external JS file -->
+    <!-- 'defer' ensures it runs after the HTML is parsed -->
+    <script src="script.js" defer></script>
+
+</body>
+</html>
